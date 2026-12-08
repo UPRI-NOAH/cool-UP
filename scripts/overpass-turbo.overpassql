@@ -16,12 +16,13 @@
   nwr["shop"="mall"]({{bbox}});
   // 💧 water
   nwr["amenity"~"^(drinking_water|fountain)$"]({{bbox}});
-  nwr["leisure"="swimming_pool"]({{bbox}});
+  nwr["leisure"~"^(swimming_pool|swimming_area)$"]({{bbox}});
   nwr["natural"="water"]({{bbox}});
   // 🥤 food & drinks
-  nwr["amenity"~"^(cafe|food_court|canteen)$"]({{bbox}});
+  nwr["amenity"~"^(cafe|food_court|canteen|fast_food)$"]({{bbox}});
   // ⛱️ shelter
   nwr["amenity"~"^(shelter|place_of_worship)$"]({{bbox}});
+  nwr["building"="roof"]({{bbox}});
   nwr["leisure"~"^(sports_centre|sports_hall)$"]({{bbox}});
   // Already tagged with the provisional Cool UP scheme
   nwr["cool_up:type"]({{bbox}});

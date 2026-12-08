@@ -15,9 +15,9 @@ community settles on a tagging scheme.
 |---|---|---|
 | `green`  | 🌳 Green & shaded | `leisure=park\|garden\|nature_reserve`, `landuse=forest\|recreation_ground\|village_green`, `natural=wood\|tree_row` |
 | `indoor` | 📚 Indoor & cool  | `amenity=library\|community_centre\|arts_centre`, `building=library`, `tourism=museum`, `shop=mall` |
-| `water`  | 💧 Water          | `amenity=drinking_water\|fountain`, `leisure=swimming_pool`, `natural=water` |
-| `food`   | 🥤 Food & drinks  | `amenity=cafe\|food_court\|canteen` |
-| `shade`  | ⛱️ Shelter        | `amenity=shelter\|place_of_worship`, `leisure=sports_centre\|sports_hall` |
+| `water`  | 💧 Water          | `amenity=drinking_water\|fountain`, `leisure=swimming_pool\|swimming_area`, `natural=water` |
+| `food`   | 🥤 Food & drinks  | `amenity=cafe\|food_court\|canteen\|fast_food` |
+| `shade`  | ⛱️ Shelter        | `amenity=shelter\|place_of_worship`, `building=roof`, `leisure=sports_centre\|sports_hall` |
 
 If a feature matches more than one rule, the first match in this order wins:
 water → indoor → food → green → shade (see `RULES` in `scripts/build_data.py`).
